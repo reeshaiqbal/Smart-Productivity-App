@@ -1,0 +1,242 @@
+/* Responsive Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-image: url(""); /* Optional background */
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100% 400px;
+  background-color: #f3f3f3;
+  min-height: 100vh;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    background-color: #3b3b3b;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: auto;
+    position: relative;
+    flex-shrink: 0;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+}
+.sidebar a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+}
+
+/* Page content. The value of the margin-left property should match the value of the sidebar's width property */
+div.content{
+  padding: 1px 16px;
+}
+
+.sidebar h1 {
+    color: #bbb;
+    text-align: center;       /* Center text horizontally */
+    margin: 20px 0;           /* Adds vertical spacing above and below */
+    font-size: 22px;          /* Optional: makes heading look more prominent */
+}
+
+.sidebar a i {
+    margin-right: 10px;
+    width: 20px; /* Ensures icons align nicely */
+    text-align: center;
+}
+
+.todo-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 15px auto;
+  padding: 25px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 25px;
+  width: 600px;
+  min-height: 700px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.main-heading h1 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+  color: black;
+}
+
+/* Input */
+#my-Input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin-bottom: 25px;
+}
+
+/* === Category Section === */
+.category-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.card {
+  flex: 1;
+  border-radius: 20px;
+  padding: 15px 10px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 100px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card i {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+/* Card Text */
+.card-text h2 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.card-text span {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+/* Specific Gradient Colors */
+#Card-0 {
+  background: linear-gradient(to bottom right, #ff6a00, #ee0979); /* Shopping */
+}
+
+#Card-1 {
+  background: linear-gradient(to bottom right, #f7971e, #ffd200); /* Office */
+}
+
+#Card-2 {
+  background: linear-gradient(to bottom right, #00c9ff, #92fe9d); /* Grocery */
+}
+
+/* List Container */
+.listmain {
+  width: 100%;
+  max-height: 310px; /* Scrollable limit */
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-top: 20px;
+}
+
+
+/* List Styles */
+#main-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* List Item Styling */
+#main-list li {
+  background-color: #f2f2f2;
+  padding: 14px 20px;
+  border-radius: 15px;
+  border: 2px solid #bbb;
+  font-size: 1rem;
+  text-align: left;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#main-list li:hover {
+  background-color: #e0e0e0;
+  transform: translateX(3px);
+}
+
+
+/* Position the buttons at the bottom-right of the box */
+.function-buttons {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+/* Style individual buttons */
+.function-buttons button {
+  background-color: #1E90FF; /* nice vibrant purple */
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.function-buttons button:hover {
+  background-color: white; /* slightly darker on hover */
+}
+
+/* Ensure icons inside buttons are scaled properly */
+.function-buttons img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* ========== RESPONSIVE DESIGN START ========== */
+
+/* Ensure body doesn't overflow */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ========== RESPONSIVE DESIGN END ========== */
+

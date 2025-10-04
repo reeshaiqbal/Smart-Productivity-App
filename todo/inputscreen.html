@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inputscreen.css"> 
+</head>
+<body>
+    <div>
+    <div class="inputheading">
+        <h1>Make your Todo</h1>
+    </div>
+    <div>
+        <textarea id="todo-input" rows="10" placeholder="Enter your todo here"></textarea>
+</div>
+            <div>
+                <label for="category-input">Select Category:</label>
+                <select id="category-input">
+                    <option value="Office">Office</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Grocery">Grocery</option>
+                </select>
+            </div>
+           <div class="button-wrapper">
+  <button id="save-btn">Save</button>
+  <button id="del-btn">Remove</button>
+</div>
+    </div>
+    
+    <script src="inputscreen.js"></script>
+        <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="timer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="main-container">
+      <div class="sidebar">
+  <h1>Focus Pro</h1>
+  <a class="active" href="../home.html"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="../todo/main.html"><i class="fa-solid fa-list-check"></i> Todo List</a>
+  <a href="timer.html"><i class="fa-solid fa-clock"></i> Pomodoro Timer</a>
+  <a href="../tracker/habittracker.html"><i class="fa-solid fa-chart-line"></i> Habit Tracker</a>
+  <a id="logout-text" href="../index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+</div>
+    <div class="timer">
+      <h1>Pomodoro Timer</h1>
+      <input type="text" placeholder="Enter Task"/>
+      <div id="timer">6:00</div>
+      <div>
+        <p id="status"></p>
+      </div>
+      <div id="button-container">
+        <button id="start-btn"><i class="fas fa-play"></i></button>
+        <button id="pause-btn"><i class="fas fa-pause"></i></button>
+        <button id="reset-btn"><i class="fas fa-rotate-left"></i></button>
+      </div>
+    </div>
+  </div>
+  <script src="timer.js"></script>
+</body>
+</html>

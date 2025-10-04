@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+      <link rel="stylesheet" href="../home.css">
+
+</head>
+<body>
+  <div class="main-container">
+   <div class="sidebar">
+  <h1>Focus Pro</h1>
+  <a class="active" href="../home.html"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="main.html"><i class="fa-solid fa-list-check"></i> Todo List</a>
+  <a href="../pd-timer/timer.html"><i class="fa-solid fa-clock"></i> Pomodoro Timer</a>
+  <a href="../tracker/habittracker.html"><i class="fa-solid fa-chart-line"></i> Habit Tracker</a>
+  <a id="logout-text" href="../index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+</div>
+    <div class="todo-box">
+      <div class="main-heading">
+        <h1>My Todo's</h1>
+      </div>
+      <input type="text" id="my-Input" placeholder="Search for tasks here">
+      <!-- Category Section -->
+      <div class="category-section">
+        <div class="card" id="Card-0">
+          <i class="fas fa-shopping-cart"></i>
+          <div class="card-text">
+            <h2>Shopping</h2>
+            <span id="tasks-count0">3 Tasks</span>
+          </div>
+        </div>
+        <div class="card" id="Card-1">
+          <i class="fas fa-briefcase"></i>
+          <div class="card-text">
+            <h2>Office</h2>
+            <span id="tasks-count1">1 Task</span>
+          </div>
+        </div>
+        <div class="card" id="Card-2">
+          <i class="fas fa-shopping-basket"></i>
+          <div class="card-text">
+            <h2>Grocery</h2>
+            <span id="tasks-count2">2 Tasks</span>
+          </div>
+        </div>
+      </div>
+      <div class="listmain">
+        <ul id="main-list"></ul>
+      </div>
+    </div>
+  </div>
+  <div class="function-buttons">
+        <button id="delbutton">
+          <img src="../assets/images/bin.png" alt="Delete" width="25" height="25">
+        </button>
+        <button id="addbutton">
+          <img src="../assets/images/plus.png" alt="Add" width="25" height="25">
+        </button>
+      </div>
+  <script src="main.js"></script>
+</body>
+</html>

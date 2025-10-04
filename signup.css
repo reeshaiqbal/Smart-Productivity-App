@@ -1,0 +1,173 @@
+/* Reset and base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-image: url("assets/images/Purple\ and\ Blue\ 3d\ Futuristic\ Login\ and\ Sign-up\ Website\ Page\ UI\ Desktop\ Prototype.png"); /* ✅ correct path */
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100% 800px; /* ✅ makes the image smaller */
+  
+height: 100vh;        /* ✅ set fixed height */
+  overflow: hidden;     /* ✅ prevent scroll */
+  padding: 0;           /* ✅ remove vertical padding */
+}
+
+.box {
+  margin-right: 300px;
+  margin-left: auto; 
+   max-width: 475px;
+  width: 100%;
+
+}
+
+.form-container {
+  max-width: 525px;
+  width: 100%;
+  background-color: transparent;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 40px;
+  font-weight: 500px;
+  letter-spacing: 2.5px; 
+  width: 100%;  
+  color: white;
+}
+
+.form-container p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #bbb;
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-radius: 30px;
+  border: 2px solid white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  background-color: transparent;
+  color: white;
+}
+
+.form-container label {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.dob-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.dob-group select {
+  flex: 1 1 30%;
+  color: black;
+  background-color: white;
+}
+
+/* Button Styling */
+#Sign-Up {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 1.1rem;
+  border: 2px solid white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#Sign-Up:hover {
+  background: white;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .dob-group {
+    flex-direction: column;
+  }
+
+  .dob-group select {
+    flex: 1 1 100%;
+  }
+}
+
+/* Add margin below the main heading */
+.form-container h1:first-of-type {
+  margin-bottom: 25px;
+}
+
+/* Add margin above the button */
+#Sign-Up {
+  margin-top: 20px;
+}
+
+.app-name {
+  position: absolute;
+  top: 50px;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.app-name h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4a00e0; /* same purple tone as your button */
+  margin: 0;
+}
+
+.input-box {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px 16px;
+  padding-left: 45px; /* ✅ make space for the icon */
+  border-radius: 30px;
+  border: 2px solid white;
+  font-size: 14px;
+  outline: none;
+  background-color: transparent;
+  color: white;
+  box-sizing: border-box;
+}
+
+.input-box i {
+  position: absolute;
+  left: 16px;
+  top: 37%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 1rem;
+  pointer-events: none;
+}

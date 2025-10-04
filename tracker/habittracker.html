@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="habittracker.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+  <div class="habit-container">
+    <div class="sidebar">
+  <h1>Focus Pro</h1>
+  <a class="active" href="../home.html"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="../todo/main.html"><i class="fa-solid fa-list-check"></i> Todo List</a>
+  <a href="../pd-timer/timer.html"><i class="fa-solid fa-clock"></i> Pomodoro Timer</a>
+  <a href="habittracker.html"><i class="fa-solid fa-chart-line"></i> Habit Tracker</a>
+  <a id="logout-text" href="../index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+</div>
+    <div class="container">
+      <div class="calendar-section">
+        <div class="header">
+          <div id="month-year"></div>
+          <button id="prev-month-btn">Previous</button>
+          <button id="next-month-btn">Next</button>
+        </div>
+        <div class="body">
+          <div id="week-days">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thur</div>
+            <div>Fri</div>
+            <div>Sat</div>
+          </div>
+          <div id="month-dates"></div>
+        </div>
+
+
+        <div class="streak-container" id="streak-display"></div>
+      </div>
+
+      <div class="habits-list-container">
+        <h1>Habit's List</h1>
+        <div class="input-row">
+          <input type="text" id="habit-input" placeholder="Enter a habit">
+          <button id="add-habit-btn">Add</button>
+        </div>
+        <ul id="habits-list"></ul>
+      </div>
+    </div>
+  </div>
+  <script src="habittracker.js"></script>
+</body>
+</html>

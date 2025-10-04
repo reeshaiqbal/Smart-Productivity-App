@@ -1,0 +1,115 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #c3cfe2);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  min-height: 100vh;
+}
+
+/* Outer Container */
+body > div {
+  background-color: white;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 1200px;
+  min-height: 675px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Heading */
+.inputheading h1 {
+  text-align: center;
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+/* Input Field */
+#todo-input {
+  width: 100%;
+  padding: 18px 15px; /* Increased padding for height */
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+
+#todo-input:focus {
+  border-color: black;
+  outline: none;
+}
+
+/* Select Category */
+label {
+    margin-top: 20px;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  display: block;
+  color: #444;
+}
+
+#category-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  transition: 0.3s;
+}
+
+#category-input:focus {
+  border-color: black;
+  outline: none;
+}
+
+/* Buttons */
+#save-btn,
+#del-btn {
+  margin-top: 20px;
+  width: 90px;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: 2px solid #bbb;
+  border-radius: 10px;
+  color: black;
+  background-color: #63C5DA;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  gap: 20px;                 /* Space between buttons */
+  margin-top: 20px;          /* Some space from inputs above */
+}
+
+
+
+/* Responsive (for small screens) */
+@media (max-width: 480px) {
+  body > div {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .inputheading h1 {
+    font-size: 1.5rem;
+  }
+}

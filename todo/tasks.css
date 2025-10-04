@@ -1,0 +1,61 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #fdf6f0;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Category Heading */
+#catg {
+  font-size: 2.2rem;
+  color: #2e1d1d;
+  background-color: #fff;
+  padding: 18px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Task List Container */
+.listmain {
+  width: 100%;
+  max-width: 700px;
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Main List Styling */
+#main-list {
+  list-style: none;
+}
+
+/* Individual Task Item */
+#main-list li {
+  background-color: #4B9AFC;
+  padding: 18px 24px;
+  margin-bottom: 15px;
+  border-left: 6px solid #2958CE;
+  border-radius: 10px;
+  color: #2e1d1d;
+  font-size: 1.05rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+#main-list li:hover {
+  background-color: #ffefe2;
+  transform: scale(1.015);
+}

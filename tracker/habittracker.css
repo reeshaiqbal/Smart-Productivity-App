@@ -1,0 +1,316 @@
+.streak-container::before {
+  content: '';
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+  background-image: url('../assets/images/fire.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  vertical-align: middle;
+}
+
+/* Input row styles for aligning input and button */
+.input-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a132f;
+    color: white;
+    min-height: 100vh;
+}
+
+
+.habit-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 100vh;
+}
+
+/* Sidebar styles (optional, for consistency) */
+.sidebar {
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    background-color: #3b3b3b;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: auto;
+    position: relative;
+    flex-shrink: 0;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+}
+.sidebar a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+}
+
+/* Page content. The value of the margin-left property should match the value of the sidebar's width property */
+div.content{
+  padding: 1px 16px;
+}
+
+.sidebar h1 {
+    color: #bbb;
+    text-align: center;       /* Center text horizontally */
+    margin: 20px 0;           /* Adds vertical spacing above and below */
+    font-size: 22px;          /* Optional: makes heading look more prominent */
+}
+
+.sidebar a i {
+    margin-right: 10px;
+    width: 20px; /* Ensures icons align nicely */
+    text-align: center;
+}
+
+
+.container{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 3rem 2.5rem 2.5rem 2.5rem;
+    min-height: 100vh;
+    gap: 2.5rem;
+    width: 900px;
+    max-width: 98vw;
+}
+
+.calendar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 2;
+  min-width: 350px;
+  position: relative;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  width: 100%;
+}
+.habits-list-container {
+  flex: 1;
+  margin-left: 2.5rem;
+  min-width: 250px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#month-year {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #4e54c8;
+  letter-spacing: 1px;
+}
+
+.header button {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.header button:hover {
+  background: linear-gradient(90deg, #8f94fb 0%, #4e54c8 100%);
+}
+
+.body {
+  background: #f6f9ff;
+  border-radius: 16px;
+  padding: 24px 24px 18px 24px;
+  box-shadow: 0 2px 8px rgba(31, 38, 135, 0.07);
+  width: 100%;
+  max-width: 100%;
+}
+
+#week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+  color: #4e54c8;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}
+
+#month-dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+#month-dates div {
+  background: #e0e7ff;
+  border-radius: 10px;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: #4e54c8;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 4px rgba(31, 38, 135, 0.05);
+}
+
+#month-dates div.blank {
+  background: transparent;
+  box-shadow: none;
+  cursor: default;
+}
+
+#month-dates div.current-day {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(31, 38, 135, 0.15);
+}
+
+#month-dates div.done {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(67, 233, 123, 0.15);
+}
+
+#month-dates div:hover:not(.blank):not(.current-day):not(.done) {
+  background: #b2bfff;
+  color: #222;
+}
+
+
+input#habit-input {
+  width: 90%;
+  padding: 14px 22px;
+  border-radius: 20px;
+  border: 1px solid #b2bfff;
+  margin: 18px 0 8px 0;
+  font-size: 1.1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+input#habit-input:focus {
+  border: 1.5px solid #4e54c8;
+}
+
+button#add-habit-btn {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.2s;
+}
+button#add-habit-btn:hover {
+  background: linear-gradient(90deg, #38f9d7 0%, #43e97b 100%);
+}
+
+#habits-list {
+  margin-top: 18px;
+  padding: 0 18px 0 0;
+  list-style: none;
+  width: 100%;
+  max-width: 100%;
+  max-height: 500px; /* Scrollable limit */
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+#habits-list li {
+  background: #f6f9ff;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  padding: 16px 32px;
+  color: #4e54c8;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 4px rgba(31, 38, 135, 0.07);
+  transition: background 0.2s, color 0.2s;
+  width: 100%;
+  max-width: 100%;
+  gap: 15px;
+}
+#habits-list li.done {
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  color: #fff;
+  text-decoration: line-through;
+}
+#habits-list button.habitdelbtn {
+  background: #ff6b81;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-left: 12px;
+  transition: background 0.2s;
+}
+#habits-list button.habitdelbtn:hover {
+  background: #ff4757;
+}
+
+.done {
+  background-color: #90ee90 !important; /* light green */
+  color: #222;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #43e97b;
+  font-weight: 600;
+  padding-left: 0.2rem;
+}
+
+/* Streak container at bottom left of calendar */
+.streak-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 2rem 0 0 0;
+  margin-left: 0;
+  align-self: flex-start;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  width: max-content;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  color: black;
+}
+
